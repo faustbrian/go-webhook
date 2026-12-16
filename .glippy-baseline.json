@@ -1,0 +1,243 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "nil-flow",
+      "path": "adapters/outbox/outbox_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "11a65f823bb119f9585958e6c7f821ed2ff5a095752db2a1e99180b6c5b46eda",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "adapters/queue/example_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "9fdc3d623ac18792a77844fb2381a01b03423f8f91371b63165dee52c3b474f8",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "adapters/queue/queue_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "54f4a3c55e9c7549954ae83fe7badaca763f4434848a4e0ad1d5436293749f78",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "body_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "5b320793d21d3b9a9c2c697945c23fddc0d6954fb1c5bbb4214376ae8f58c39b",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "body_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "eae1f7a6a06f3ed73f84abc0ea2ca3a00ecdc0169e1c252af37f6868eeb48f0a",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "boundary_contract_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "aae436a1a7ade2cc971fab17e310c5f856f0fd2a16e7fa9f6f8b2ed54e74142f",
+      "count": 3
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "boundary_contract_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "e620f58244afb587c5f90817c6e900fd1b19aa1fca96cc5cf39f1726e09b92ac",
+      "count": 2
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "core_errors_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "0ae5fec48b6b36b03dd1b44167a94310d91cd8316f5ba4db1f2382b0759dbd0b",
+      "count": 3
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "231b112c5596a487240a49ccc0ede487acf38b782317bdfeed9c516012db6dea",
+      "count": 5
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "59453813aa51d9348748a412fcc27b2cb0b02b66ad46ce63c1bdf40e0dd4440f",
+      "count": 5
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "59453813aa51d9348748a412fcc27b2cb0b02b66ad46ce63c1bdf40e0dd4440f",
+      "count": 9
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "68c1683943cdc7f988eade33a7bd50ca9d40a261190e27df4d8ae7a4d281e62a",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "9a8a8963914bebf6020d12c32225f15064f4ea6d876cb13800ef68ec62962e97",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "a3418726e6e1d7dae3b860a84bca66f91612657901aac0ef092d26da0be1a072",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "bfc709d4e4ed7beedf273bbe6e2d8f8893802eb7b531fe074a805ab946fdd57c",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "core_errors_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "c00cf45fd7818cfc97c78bab8d0f101e7885565e647a6075f7078ac63573dde8",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "example_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "f325974e041289de768cbe2fbc62cd73a57d65e5d5bef0e997ef67d6698317fc",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "example_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "15d59455f1863b827d3350f62adac3af1848c015b5c09dfccab8c8dde49d4480",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "example_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "83999249a18dd4787a8f0bef54a6e1f3d4f74d043912e1b68470472f79508c47",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "example_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "86889904505e18e0be93818c30aec34b5a12d5b5930fd62283616647dcf3f3c7",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "example_test.go",
+      "message_key": "nil-method-call",
+      "source_fingerprint": "15d59455f1863b827d3350f62adac3af1848c015b5c09dfccab8c8dde49d4480",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "2aeee611af19b73b2ba20f78069e08407dea673ad561367209ad3a421e68dc2b",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "http_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "029d65a2607ba853f26925418943ecf9a0f871c3b8967f032f23f3b5100a21e3",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "http_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "029d65a2607ba853f26925418943ecf9a0f871c3b8967f032f23f3b5100a21e3",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "http_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "7d02a7d45c585fb87819257f72f22a1d4b07e821762768efc9757123c63e51e8",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "http_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "f380df09bed5d6e5033e887f91817e09b51ef7dbad1a911171d7655c3462f71d",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "middleware_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "9a74034128cd08865fc715831a752c35eedf1e449fac2c1db6800a340e6fc4ef",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "signature_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "25b3bb597e0cbc9e57dd924b37e33ddd4cacc8bd922cec20670d0cf6b272ed8b",
+      "count": 2
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "signature_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "2cc6876490d6b73ffdef7ca59c334e44c1ad3a73ebb0069a350951ebef12e2e0",
+      "count": 2
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "signature_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "2e3977bdd5d432cdd199df4f2752e2fb3b31e773786811739f7abba9f704d26f",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "signature_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "e03732ba912e629cf964980272c3fee216e59b47aec11972a7d1732abf41af95",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "ssrf_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "3669b1d06568787025b193a3c7f55990a61ed8c5098d41bec78eb61cee2d0c7c",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "ssrf_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "530aaf4c82dd565a1bb460b97bf22fb1a8d4d33715185069d6587a5d3f89ee1b",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "ssrf_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "a4a0297665374550c64e9b44b8a8b5d41465cf7f1a5d3fdd3df6042616e1cb52",
+      "count": 2
+    }
+  ]
+}
