@@ -42,7 +42,7 @@ are currently not assessed. The first four decisions retain reproducible
 independent Python standard-library fixture evidence without classifying that
 primitive comparison as maintained-peer agreement.
 
-Run `golib specification check` for structural validation and
-`golib specification check --online` to revalidate monitored authority bytes.
-Reviewed changes to monitored authorities are preserved in the append-only
+`scripts/check-conformance.sh` validates the manifest structure and decision
+register; revalidate monitored authority bytes against their pinned digests
+when reviewing an authority change. Reviewed changes to monitored authorities are preserved in the append-only
 [upstream authority review history](upstream-reviews.md).

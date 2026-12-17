@@ -13,7 +13,7 @@ specification, timestamp and body rules, rotation behavior, positive vectors,
 negative mutations, and source links are isolated in a provider package.
 Generic compatibility does not imply provider compatibility.
 
-Run `make interoperability`. The Python checker reconstructs canonical bytes
+Run `python3 scripts/check_interoperability.py`. The Python checker reconstructs canonical bytes
 without importing this Go module, verifies the expected canonical base64url,
 body digest, and signatures, and fails on drift.
 
