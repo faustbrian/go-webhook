@@ -17,8 +17,8 @@ Common failures:
 - one attempt only: an idempotency key is required for retries;
 - queue/outbox repeats: ensure only the durable layer owns retry scheduling.
 
-Release is blocked by any red `make check-full`, `make safety`, or
-`make interoperability` gate, canonical drift, coverage below 100%, race/fuzz
+Release is blocked by any red CI job, `scripts/check-safety.sh` or
+`scripts/check-coverage.sh` failure, canonical drift, coverage below 100%, race/fuzz
 failure, unresolved high/medium finding, or unsupported provider claim. The
 release rehearsal verifies the intended module version. Publication requires a
 signed tag on the verified main commit, a GitHub release, and public-proxy and

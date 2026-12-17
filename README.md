@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-webhook/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-webhook/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-webhook/actions/workflows/ci.yml)
-[![Mutation](https://img.shields.io/badge/mutation-selected_assurance-blue)](CONTRIBUTING.md#verification)
 [![Documentation](https://img.shields.io/badge/docs-structural_checks_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-webhook/v3.svg)](https://pkg.go.dev/github.com/faustbrian/go-webhook/v3)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-webhook?sort=semver)](https://github.com/faustbrian/go-webhook/releases)
@@ -102,18 +101,14 @@ fixtures.
 ## Development
 
 ```sh
-make check
-make safety
-make interoperability
-make conformance
+scripts/check.sh
+scripts/check-safety.sh
+python3 scripts/check_interoperability.py
+scripts/check-conformance.sh
 ```
 
 Security reports follow [SECURITY.md](SECURITY.md). Contributions follow
 [CONTRIBUTING.md](CONTRIBUTING.md). The project is MIT licensed.
 Dependency attribution is recorded in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-For ecosystem-wide package selection and ownership guidance, see the versioned
-[Golib ecosystem index](https://github.com/faustbrian/go-library-tools/tree/v1.4.0/docs/ecosystem)
-and its [Protocols and descriptions family](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
 
 Continue with the [documentation index](docs/README.md).

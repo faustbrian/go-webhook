@@ -38,15 +38,19 @@ or a local compatibility check alone is not a release verdict.
 Release evidence is collected from a clean final tree with:
 
 ```sh
-make check-full
+scripts/check.sh
+scripts/check-format.sh
+scripts/check-coverage.sh
+scripts/check-safety.sh
 go mod verify
 git status --porcelain=v1
 ```
 
-`make check-full` aggregates format, vet, static analysis, tests, meaningful 100%
-production coverage, race, bounded fuzzing, allocation benchmarks, executable
-documentation, `GO-SAFETY-1`, independent interoperability, and vulnerability
-scanning. GitHub Actions runs the repository and module gates.
+`scripts/check.sh` runs vet, glippy, gosec, race-enabled tests and
+vulnerability scanning; the other scripts check formatting, meaningful 100%
+production coverage and `GO-SAFETY-1`. GitHub Actions also runs executable
+documentation, conformance, independent interoperability, fuzz smoke, secret
+scanning and the API compatibility check.
 
 ## Verdict criteria
 
